@@ -1,0 +1,23 @@
+import Link from "next/link";
+import styles from "./UserMenu.module.css";
+
+// Задача 5. Async серверний компонент: getCurrentUser().
+// Гість — розмітка нижче. Користувач — email і форма виходу:
+// <div className={styles.menu}>
+//   <span className={styles.email}>{user.email}</span>
+//   <form action={logoutAction}>
+//     <button className="button" type="submit">Вийти</button>
+//   </form>
+// </div>
+export function UserMenu() {
+  return (
+    <div className={styles.menu}>
+      <Link className="button" href="/login">
+        Увійти
+      </Link>
+      <Link className="button buttonPrimary" href="/register">
+        Реєстрація
+      </Link>
+    </div>
+  );
+}
