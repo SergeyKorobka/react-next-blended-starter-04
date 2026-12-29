@@ -16,8 +16,10 @@ cd <назва-репозиторію>
 npm install
 ```
 
-2. Скопіюй `.env.example` у `.env.local`. Адресу бекенду візьми зі сторінки заняття в Notion і впиши в `API_URL`.
+2. Скопіюй `.env.example` у `.env.local`. Адреси бекенда й зображень у ньому вже вписані.
 3. `npm run dev`.
+
+Бекенд — [Meetly API](https://meetly-api.goit.study/docs): маршрути, поля й помилки описано у Swagger.
 
 Застосунок відкривається за адресою http://localhost:3000.
 
@@ -35,6 +37,6 @@ git switch -c task-1
 
 ## Що вже є в шаблоні
 
-еталонне рішення заняття 03 (без локального сервера: тепер працюємо з бекендом курсу), картинка `public/og.jpg` і іконка `app/icon.png`, схема `schemas/auth.ts`, типи `Session`, `User`, `Theme`, форми входу й реєстрації на React Hook Form, розмітка `ThemeToggle`, `UserMenu`, сторінки `(auth)` і `/my`, заготовки сервісів і дій.
+еталонне рішення заняття 03 (без токена: тепер користувач входить в акаунт), картинка `public/og.jpg` і іконка `app/icon.png`, схема `schemas/auth.ts`, типи `Session`, `User`, `Theme`, форми входу й реєстрації на React Hook Form, розмітка `ThemeToggle`, `UserMenu`, сторінки `(auth)` і `/my`, заготовки сервісів і дій.
 
 Місця для коду позначено коментарями «Задача N». Перед кожним PR: `npm run lint` і `npm run build` без помилок.
