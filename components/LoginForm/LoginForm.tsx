@@ -31,9 +31,9 @@ export function LoginForm() {
   }, [reset]);
 
   const handleFormSubmit = async (values: AuthFormValues) => {
-    // Задача 4. Викличте loginAction(values) і покажіть result.error через setError("root").
+    // Етап 3: замініть цей код на виклик loginAction
     console.log(values);
-    setError("root", { message: "Серверна дія ще не підключена" });
+    setError("root", { message: "Серверну дію ще не підключено" });
   };
 
   return (
@@ -44,9 +44,7 @@ export function LoginForm() {
     >
       <div className={styles.heading}>
         <h1 className={styles.title}>Вхід</h1>
-        <p className={styles.text}>
-          Увійдіть, щоб створювати мітапи й бачити свої реєстрації.
-        </p>
+        <p className={styles.text}>Увійдіть, щоб створювати мітапи.</p>
       </div>
 
       <div className="field">
@@ -58,15 +56,9 @@ export function LoginForm() {
           id={emailId}
           type="email"
           autoComplete="email"
-          aria-invalid={!!errors.email}
-          aria-describedby={errors.email ? `${emailId}-error` : undefined}
           {...register("email")}
         />
-        {errors.email && (
-          <p className="fieldError" id={`${emailId}-error`}>
-            {errors.email.message}
-          </p>
-        )}
+        {errors.email && <p className="fieldError">{errors.email.message}</p>}
       </div>
 
       <div className="field">
@@ -78,14 +70,10 @@ export function LoginForm() {
           id={passwordId}
           type="password"
           autoComplete="current-password"
-          aria-invalid={!!errors.password}
-          aria-describedby={errors.password ? `${passwordId}-error` : undefined}
           {...register("password")}
         />
         {errors.password && (
-          <p className="fieldError" id={`${passwordId}-error`}>
-            {errors.password.message}
-          </p>
+          <p className="fieldError">{errors.password.message}</p>
         )}
       </div>
 

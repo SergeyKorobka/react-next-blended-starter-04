@@ -37,6 +37,8 @@ git switch -c task-1
 
 ## Що вже є в шаблоні
 
-еталонне рішення заняття 03 (без токена: тепер користувач входить в акаунт), картинка `public/og.jpg` і іконка `app/icon.png`, схема `schemas/auth.ts`, типи `Session`, `User`, `Theme`, форми входу й реєстрації на React Hook Form, розмітка `ThemeToggle`, `UserMenu`, сторінки `(auth)` і `/my`, заготовки сервісів і дій.
+Рішення заняття 03 без токена: тепер користувач входить в акаунт, і бекенд впізнає його за кукою.
 
-Місця для коду позначено коментарями «Задача N». Перед кожним PR: `npm run lint` і `npm run build` без помилок.
+Для нових етапів готові картинка `public/og.jpg` і іконка `app/icon.png`, схема `schemas/auth.ts`, типи `Session`, `User` і `Theme`, сторінки `/login` і `/register` з формами, розмітка `UserMenu` і `ThemeToggle`.
+
+Перед кожним PR: `npm run lint` і `npm run build` без помилок.

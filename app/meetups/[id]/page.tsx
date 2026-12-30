@@ -4,10 +4,6 @@ import { MeetupDetails } from "@/components/MeetupDetails/MeetupDetails";
 import { MessagePanel } from "@/components/MessagePanel/MessagePanel";
 import { getMeetupById } from "@/services/meetups";
 
-// Задача 1. generateMetadata: title і description мітапу, openGraph з обкладинкою
-// (images: [{ url: meetup.coverImage, width: 1200, height: 630 }]);
-// для неіснуючого мітапу — title «Мітап не знайдено».
-
 export default function MeetupPage({ params }: PageProps<"/meetups/[id]">) {
   return (
     <Suspense

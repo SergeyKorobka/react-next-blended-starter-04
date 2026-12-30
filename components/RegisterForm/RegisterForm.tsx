@@ -31,9 +31,9 @@ export function RegisterForm() {
   }, [reset]);
 
   const handleFormSubmit = async (values: AuthFormValues) => {
-    // Задача 4. Викличте registerAction(values) і покажіть result.error через setError("root").
+    // Етап 3: замініть цей код на виклик registerAction
     console.log(values);
-    setError("root", { message: "Серверна дія ще не підключена" });
+    setError("root", { message: "Серверну дію ще не підключено" });
   };
 
   return (
@@ -58,15 +58,9 @@ export function RegisterForm() {
           id={emailId}
           type="email"
           autoComplete="email"
-          aria-invalid={!!errors.email}
-          aria-describedby={errors.email ? `${emailId}-error` : undefined}
           {...register("email")}
         />
-        {errors.email && (
-          <p className="fieldError" id={`${emailId}-error`}>
-            {errors.email.message}
-          </p>
-        )}
+        {errors.email && <p className="fieldError">{errors.email.message}</p>}
       </div>
 
       <div className="field">
@@ -78,14 +72,10 @@ export function RegisterForm() {
           id={passwordId}
           type="password"
           autoComplete="new-password"
-          aria-invalid={!!errors.password}
-          aria-describedby={errors.password ? `${passwordId}-error` : undefined}
           {...register("password")}
         />
         {errors.password && (
-          <p className="fieldError" id={`${passwordId}-error`}>
-            {errors.password.message}
-          </p>
+          <p className="fieldError">{errors.password.message}</p>
         )}
       </div>
 
